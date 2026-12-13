@@ -1,24 +1,25 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/plate-dark.svg?v=5">
-  <img src="assets/plate.svg?v=5" alt="Plate 02: a field of polygonal cells, interrupted by a dark vertical band." width="100%">
-</picture>
+<!-- Картинки рисует render/ в репозитории makriq/makriq. Правьте render/content.mjs, а не SVG. -->
 
-# makriq-org
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/hero-makriq-org-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/hero-makriq-org-light.svg" width="100%" alt="makriq-org: Клиенты, которые находят дорогу. Android-приложения для свободного интернета и сервисы, на которых они держатся."></picture></p>
 
-Android clients for networks that are harder to reach than they should be.
-Public repositories here are the parts of that work that can be published.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/label-projects-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/label-projects-light.svg" width="100%" alt="Проекты"></picture></p>
 
-## Projects
+<p><a href="https://github.com/makriq-org/FlClashM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/wide-FlClashM-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/wide-FlClashM-light.svg" width="100%" alt="FlClashM: Обход блокировок за одной кнопкой. Внутри mihomo, NaiveProxy, ByeDPI, OlcRTC и StormDNS."></picture></a></p>
 
-- **[FlClashM](https://github.com/makriq-org/FlClashM)** — Android client for mihomo with NaiveProxy, ByeDPI, OlcRTC and StormDNS built in. Fork of FlClashX, GPL-3.0
-- **[qWDTT](https://github.com/makriq-org/qwdtt)** — Android client for WDTT: WireGuard over VK TURN, with profiles, subscriptions and a quick-settings tile. GPL-3.0
+<p><a href="https://github.com/makriq-org/qwdtt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/wide-qwdtt-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/wide-qwdtt-light.svg" width="100%" alt="qWDTT: WireGuard через TURN-серверы VK. Для провайдера туннель выглядит как обычный звонок."></picture></a></p>
 
-Both are Android-first. FlClashM is where the Android product is developed;
-qWDTT speaks the WDTT protocol and works against its server unchanged.
+<p><a href="https://github.com/makriq-org/FlClash"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/wide-FlClash-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/wide-FlClash-light.svg" width="100%" alt="FlClash: Независимый форк FlClash: приватный VPN-режим и раздельное туннелирование по профилю."></picture></a></p>
 
-## Forks
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/label-family-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/label-family-light.svg" width="100%" alt="Соседи"></picture></p>
 
-Kept for local patches rather than as products: [FlClash](https://github.com/makriq-org/FlClash)
-(Android-focused fork of the Clash client) and [mihomo](https://github.com/makriq-org/mihomo).
+<p>
+<a href="https://github.com/makriq"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/tab-makriq-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/tab-makriq-light.svg" width="49.5%" alt="makriq: автор"></picture></a>
+<a href="https://github.com/makriq-fun"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/tab-makriq-fun-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/tab-makriq-fun-light.svg" width="49.5%" alt="makriq-fun: Железо, которое научилось новому."></picture></a>
+</p>
 
-<sub>krystall — plate 02 of 04 · <a href="https://github.com/makriq-fun/branding">the design system</a> · December 2026</sub>
+<p>
+<a href="https://github.com/makriq-nix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/tab-makriq-nix-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/tab-makriq-nix-light.svg" width="49.5%" alt="makriq-nix: Компьютер, описанный целиком."></picture></a>
+<a href="https://github.com/makriq-archive"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/tab-makriq-archive-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/tab-makriq-archive-light.svg" width="49.5%" alt="makriq-archive: Отработали своё."></picture></a>
+</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/makriq/makriq/main/assets/footer-dark.svg"><img src="https://raw.githubusercontent.com/makriq/makriq/main/assets/footer-light.svg" width="100%" alt="Обновляется каждое утро"></picture></p>
